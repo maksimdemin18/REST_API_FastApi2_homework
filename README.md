@@ -78,6 +78,9 @@ curl -X POST "http://localhost:8000/user" \
 ```
 {"id":1,"username":"demin","role":"admin","created_at":"2026-03-13T17:45:13.277417"}%
 ```
+
+<img width="1096" height="181" alt="add" src="https://github.com/user-attachments/assets/3675b18f-43e9-4a59-aa2f-08019a673d5a" />
+
 Пример логина
 ```
 curl -X POST "http://localhost:8000/login" \
@@ -91,6 +94,8 @@ curl -X POST "http://localhost:8000/login" \
 ```
 {"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiZXhwIjoxNzczNTk2NzgzfQ.AOHl6hewUk3u69-P6Tn3RUwn6vIcvGYwREvmkdxwjOo","token_type":"bearer","expires_in":172800}%
 ```
+
+<img width="1652" height="156" alt="auth" src="https://github.com/user-attachments/assets/2eeb874d-3e1e-4676-9734-3a006a5047d9" />
 
 Пример создания обычного пользователя
 ```
@@ -107,6 +112,8 @@ curl -X POST "http://localhost:8000/user" \
 {"id":2,"username":"uzver","role":"user","created_at":"2026-03-13T17:48:06.788387"}%
 ```
 
+<img width="1652" height="180" alt="user" src="https://github.com/user-attachments/assets/5ccb6f69-f262-40bf-bfb7-c6746d1e5460" />
+
 Пример создания объявления
 ```
 curl -X POST "http://localhost:8000/advertisement" \
@@ -122,6 +129,8 @@ curl -X POST "http://localhost:8000/advertisement" \
 ```
 {"id":1,"title":"Продам совесть","description":"Хорошее состояние","price":15000.0,"author":"uzver","created_at":"2026-03-13T17:50:30.624492"}%
 ```
+
+<img width="1652" height="344" alt="obyava" src="https://github.com/user-attachments/assets/ed980b88-6344-4117-972b-7b0d8785bf11" />
 
 
 POST /login — получение JWT токена на 48 часов
