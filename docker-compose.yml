@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  advertisement_api:
+    build: .
+    container_name: advertisement_api
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: sqlite:////app/data/advertisements.db
+      SECRET_KEY: super-secret-key-change-this-value
+    volumes:
+      - advertisement_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  advertisement_data:
